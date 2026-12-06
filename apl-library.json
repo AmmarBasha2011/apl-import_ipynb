@@ -1,0 +1,20 @@
+{
+  "name": "import_ipynb",
+  "package": "import-ipynb",
+  "version": "1.0.0",
+  "title": "مكتبة import_ipynb — مكتبة import_ipynb للغة APL للغة APL",
+  "description": "مكتبة import_ipynb للغة APL. كلمات عربية للغة APL تلف حزمة import_ipynb.",
+  "entry": "import_ipynb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "import-ipynb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "import_ipynb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-import_ipynb"
+}
