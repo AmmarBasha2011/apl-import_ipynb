@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة import_ipynb للغة APL
 
 مكتبة import_ipynb للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `import_ipynb`.
